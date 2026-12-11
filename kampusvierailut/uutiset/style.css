@@ -1,0 +1,46 @@
+:root {
+    --color-primary: #012CD9;
+    --color-secondary: #8C4302;
+    --color-accent: #02784A;
+    --color-background: #FFFFFF;
+    --color-surface: #FFFFFF;
+    --color-text: #000000;
+    --color-text-muted: #595959;
+    --color-border: #7F7F7F;
+} 
+
+
+
+
+
+
+
+
+body {
+    color: var(--color-text);
+     background-color: var(--color-background);
+      font-family: "Roboto", sans-serif;}
+
+
+
+#logo {
+    width: 150px;
+    max-width: 100%;
+    display: block;
+    margin: auto;
+}   
+h1 {
+    color: #012CD9;
+}
+
+.coloraccent {
+    color: rgb(0,121,194);
+}
+.quote {
+    border-left: rgb(0,121,194) solid 5px;
+    padding-left: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+ 
